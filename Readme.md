@@ -61,7 +61,7 @@ The project includes three interactive dashboards covering order management, sup
 
 ### 1. Order Management Control Dashboard
 
-![Order Management Dashboard](/Dashboards/OrderManagementControlDashboard.gif)
+![Order Management Dashboard](</Dashboards/OrderManagementControlDashboard.gif>)
 
 **Focus areas**
 - Total orders and order completion rate
@@ -73,7 +73,7 @@ The project includes three interactive dashboards covering order management, sup
 
 ### 2. Supply Chain and Logistics Dashboard
 
-![Supply Chain and Logistics Dashboard](<../Dashboards/SupplyChain&LogisticsDashboard.gif>)
+![Supply Chain and Logistics Dashboard](</Dashboards/SupplyChain&LogisticsDashboard.gif>)
 
 **Focus areas**
 - Delivery performance by operational site
@@ -86,7 +86,7 @@ The project includes three interactive dashboards covering order management, sup
 
 ### 3. Financial and Contract Performance Dashboard
 
-![Financial and Contract Performance Dashboard](<../Dashboards/Financial&ContractPerformanceDashboard.gif>)
+![Financial and Contract Performance Dashboard](</Dashboards/Financial&ContractPerformanceDashboard.gif>)
 
 **Focus areas**
 - Invoiced revenue, cost and gross profit
