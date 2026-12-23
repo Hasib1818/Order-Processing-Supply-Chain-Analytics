@@ -61,7 +61,7 @@ The project includes three interactive dashboards covering order management, sup
 
 ### 1. Order Management Control Dashboard
 
-![Order Management Dashboard](../Dashboards/OrderManagementControlDashboard.gif)
+![Order Management Dashboard](/Dashboards/OrderManagementControlDashboard.gif)
 
 **Focus areas**
 - Total orders and order completion rate
