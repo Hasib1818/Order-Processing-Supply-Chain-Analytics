@@ -222,7 +222,7 @@ prioritization and cross-functional workload management.
 **Objective** — Evaluate delivery performance, inventory
 availability, product returns and ERP–CRM data consistency.
 
-![Supply Chain Dashboard](Dashboards/SupplyChain&LogisticsDashboard.gif)
+![Supply Chain Dashboard](../Dashboards/SupplyChain&LogisticsDashboard.gif)
 
 **Key KPIs**
 
@@ -247,7 +247,7 @@ control, return management and cross-system data reconciliation.
 **Objective** — Assess revenue, profitability, billing accuracy,
 pricing discrepancies and service contract validity.
 
-![Financial Dashboard](<Dashboards/Financial&ContractPerformanceDashboard.gif>) 
+![Financial Dashboard](<../Dashboards/Financial&ContractPerformanceDashboard.gif>) 
 
 **Key KPIs**
 
@@ -280,7 +280,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Order Status](<Results/01 Investigation.png>)
+![Order Status](<../Results/01 Investigation.png>)
 
 **Key Insight** — Of 3,000 orders, 2,843 were completed (94.77%). Blocked orders accounted for 121 of the 157 outstanding orders (77.07%).
 
@@ -292,7 +292,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Blocked Order Reasons](<Results/02 Investigation.png>)
+![Blocked Order Reasons](<../Results/02 Investigation.png>)
 
 **Key Insight** — Billing account problems (27), expired contracts (23) and service entitlement issues (21) accounted for 58.68% of the 121 holds.
 
@@ -304,7 +304,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Exception Resolution](<Results/03 Investigation.png>)
+![Exception Resolution](<../Results/03 Investigation.png>)
 
 **Key Insight** — Of 121 blocked orders, 85 had active tickets and 36 had resolved tickets.
 
@@ -316,7 +316,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![ERP & CRM Reconciliation](<Results/04 Investigation.png>)
+![ERP & CRM Reconciliation](<../Results/04 Investigation.png>)
 
 **Key Insight** — Across 35 mismatched lines, ERP recorded 255 units and CRM recorded 220, a net difference of 35 units.
 
@@ -330,7 +330,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Delivery Performance](<Results/05 Investigation.png>)
+![Delivery Performance](<../Results/05 Investigation.png>)
 
 **Key Insight** — On-time rates ranged from 60.59% at the German plant to 61.96% in Budapest. Brussels recorded 61.91%.
 
@@ -342,7 +342,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Delivery Delay](<Results/06 Investigation.png>)
+![Delivery Delay](<../Results/06 Investigation.png>)
 
 **Key Insight** — The 1,095 late deliveries averaged 2.99 days beyond the promised date. Of these, 384 were more than three days late.
 
@@ -354,7 +354,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Inventory Availability](<Results/07 Investigation.png>)
+![Inventory Availability](<../Results/07 Investigation.png>)
 
 **Key Insight** — Of 3,675 units on hand, 170 were reserved and 3,505 were available. Brussels held the fewest available units (1,064).
 
@@ -366,7 +366,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Return Validation](<Results/08 Investigation.png>)
+![Return Validation](<../Results/08 Investigation.png>)
 
 **Key Insight** — Of 203 requests, 171 (84.24%) did not match an order line for the returned product. The simulation generated return products independently, limiting the reliability of return rates.
 
@@ -380,7 +380,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Picing Differences](<Results/09 Investigation.png>)
+![Picing Differences](<../Results/09 Investigation.png>)
 
 **Key Insight** — Contactors and the two circuit breaker categories accounted for 40 of 76 flagged order lines (52.63%).
 
@@ -392,8 +392,8 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Invoice Reconciliation](<Results/10A Investigation.png>)
-![Invoice Reconciliation](<Results/10B Investigation.png>)
+![Invoice Reconciliation](<../Results/10A Investigation.png>)
+![Invoice Reconciliation](<../Results/10B Investigation.png>)
 
 **Key Insight** — Of 2,843 invoices, 2,786 matched (98.00%). Across the 57 discrepancies, billed amounts exceeded quoted totals by €7,022.37 on balance.
 
@@ -405,7 +405,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Financial Performance](<Results/11 Investigation.png>)
+![Financial Performance](<../Results/11 Investigation.png>)
 
 **Key Insight** — Invoiced revenue of €34.03 million generated €10.15 million in gross profit at a 29.83% margin. Revenue includes €844,622.67 invoiced in January 2026.
 
@@ -417,7 +417,7 @@ status are evaluated as of 31 December 2025.
 
 **SQL Evidence**
 
-![Contract Expiry](<Results/12 Investigation.png>)
+![Contract Expiry](<../Results/12 Investigation.png>)
 
 **Key Insight** — Of 200 contracts, 50 had expired. OEM customers had the highest expired share (21 of 64, or 32.81%). Ten active agreements were due to expire within 0–30 days.
 
