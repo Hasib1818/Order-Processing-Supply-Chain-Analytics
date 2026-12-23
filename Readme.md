@@ -168,9 +168,9 @@ See [`documentation/project-report.md`](documentation/project-report.md) for the
 ```text
 order-processing-supply-chain-analytics/
 ├── README.md
-├── database/
-│   └── operations.sqlite
-├── data/
+├── Database/
+│   └── Operations.Sqlite
+├── Data/
 │   ├── Contracts.csv
 │   ├── Customers.csv
 │   ├── Exceptions.csv
@@ -182,20 +182,19 @@ order-processing-supply-chain-analytics/
 │   ├── Products.csv
 │   ├── Sites.csv
 │   └── SystemMirror.csv
-├── sql/
+├── SQL/
 │   ├── 01.sql
 │   ├── 02.sql
 │   ├── ...
 │   └── 12.sql
-├── dashboards/
-│   ├── order-management-dashboard.gif
-│   ├── supply-chain-logistics-dashboard.gif
-│   └── financial-contract-dashboard.gif
-├── results/
+├── Dashboards/
+│   ├── OrderManagementControlDashboard.gif
+│   ├── SupplyChain&LogisticsDashboard.gif
+│   └── Financial&ContractPerformanceDashboard.gif
+├── Results/
 │   └── SQL investigation screenshots
-└── documentation/
-    ├── project-report.md
-    └── sql-walkthrough.html
+└── Documentation/
+    ├── report.md
 ```
 
 ## How to Run the SQL Analyses
