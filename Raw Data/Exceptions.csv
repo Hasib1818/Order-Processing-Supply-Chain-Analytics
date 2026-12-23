@@ -1,0 +1,122 @@
+ExceptionID,OrderID,IssueType,AssignedTeam,OpenedDate,ResolutionStatus,Priority
+EX0001,SO00031,Cross-system quantity mismatch,Service Operations,11/3/2025,Resolved,High
+EX0002,SO00048,Warehouse routing issue,Logistics,4/5/2025,In Progress,High
+EX0003,SO00053,Warehouse routing issue,Service Operations,7/1/2025,Open,High
+EX0004,SO00055,Expired service contract,Order Management,3/6/2025,Open,Medium
+EX0005,SO00065,Service entitlement issue,Finance,5/7/2025,In Progress,Medium
+EX0006,SO00072,Cross-system quantity mismatch,Service Operations,2/26/2025,Open,High
+EX0007,SO00077,Cross-system quantity mismatch,Finance,10/9/2025,In Progress,High
+EX0008,SO00115,Warehouse routing issue,Finance,7/1/2025,Resolved,High
+EX0009,SO00137,Incorrect pricing,Logistics,1/28/2025,Open,High
+EX0010,SO00175,Cross-system quantity mismatch,Order Management,2/28/2025,In Progress,Medium
+EX0011,SO00180,Billing account problem,Finance,1/25/2025,Open,High
+EX0012,SO00208,Incorrect pricing,Logistics,9/24/2025,Resolved,Low
+EX0013,SO00209,Service entitlement issue,Finance,8/19/2025,In Progress,Medium
+EX0014,SO00255,Service entitlement issue,Service Operations,11/6/2025,Resolved,Low
+EX0015,SO00256,Billing account problem,Order Management,9/7/2025,Open,Medium
+EX0016,SO00264,Incorrect pricing,Logistics,9/15/2025,Open,Low
+EX0017,SO00275,Warehouse routing issue,Finance,10/25/2025,Open,Medium
+EX0018,SO00277,Expired service contract,Service Operations,9/1/2025,In Progress,Low
+EX0019,SO00323,Service entitlement issue,Logistics,2/12/2025,In Progress,Medium
+EX0020,SO00341,Cross-system quantity mismatch,Order Management,11/3/2025,In Progress,High
+EX0021,SO00419,Expired service contract,Logistics,11/29/2025,In Progress,High
+EX0022,SO00434,Billing account problem,Order Management,1/14/2025,Open,Medium
+EX0023,SO00435,Incorrect pricing,Service Operations,5/6/2025,In Progress,Low
+EX0024,SO00470,Service entitlement issue,Service Operations,9/7/2025,Open,High
+EX0025,SO00502,Expired service contract,Order Management,5/29/2025,Open,Medium
+EX0026,SO00516,Warehouse routing issue,Order Management,7/1/2025,Open,Low
+EX0027,SO00562,Billing account problem,Service Operations,10/13/2025,In Progress,High
+EX0028,SO00597,Service entitlement issue,Logistics,8/2/2025,Open,High
+EX0029,SO00677,Billing account problem,Finance,6/15/2025,Resolved,High
+EX0030,SO00698,Billing account problem,Logistics,10/8/2025,In Progress,High
+EX0031,SO00730,Expired service contract,Logistics,1/20/2025,In Progress,Low
+EX0032,SO00759,Cross-system quantity mismatch,Logistics,8/17/2025,Resolved,Medium
+EX0033,SO00764,Warehouse routing issue,Service Operations,11/8/2025,Open,Medium
+EX0034,SO00766,Warehouse routing issue,Logistics,8/2/2025,Resolved,Medium
+EX0035,SO00774,Warehouse routing issue,Logistics,1/9/2025,In Progress,High
+EX0036,SO00809,Service entitlement issue,Service Operations,2/4/2025,Open,Medium
+EX0037,SO00819,Incorrect pricing,Order Management,6/22/2025,In Progress,High
+EX0038,SO00934,Service entitlement issue,Finance,6/22/2025,In Progress,High
+EX0039,SO00951,Service entitlement issue,Finance,2/7/2025,Resolved,Medium
+EX0040,SO00978,Expired service contract,Finance,2/15/2025,In Progress,Medium
+EX0041,SO00987,Service entitlement issue,Finance,2/5/2025,Open,High
+EX0042,SO01038,Service entitlement issue,Finance,7/2/2025,Resolved,High
+EX0043,SO01047,Billing account problem,Service Operations,11/3/2025,Resolved,High
+EX0044,SO01123,Billing account problem,Logistics,1/28/2025,Resolved,High
+EX0045,SO01128,Billing account problem,Order Management,12/16/2025,Resolved,High
+EX0046,SO01188,Cross-system quantity mismatch,Order Management,1/10/2025,Resolved,Low
+EX0047,SO01192,Expired service contract,Order Management,3/20/2025,Open,High
+EX0048,SO01193,Service entitlement issue,Order Management,4/28/2025,Resolved,Medium
+EX0049,SO01194,Service entitlement issue,Order Management,7/6/2025,Open,Medium
+EX0050,SO01200,Billing account problem,Finance,10/27/2025,In Progress,High
+EX0051,SO01231,Incorrect pricing,Order Management,11/8/2025,In Progress,Low
+EX0052,SO01247,Expired service contract,Logistics,5/19/2025,Open,Low
+EX0053,SO01264,Service entitlement issue,Logistics,7/9/2025,Resolved,Low
+EX0054,SO01265,Billing account problem,Order Management,1/11/2025,Open,High
+EX0055,SO01274,Expired service contract,Order Management,4/15/2025,Open,Medium
+EX0056,SO01277,Incorrect pricing,Logistics,12/4/2025,In Progress,High
+EX0057,SO01304,Billing account problem,Logistics,4/17/2025,Resolved,Low
+EX0058,SO01318,Warehouse routing issue,Service Operations,6/16/2025,Open,Low
+EX0059,SO01322,Warehouse routing issue,Order Management,5/22/2025,Resolved,High
+EX0060,SO01324,Warehouse routing issue,Finance,3/16/2025,Open,High
+EX0061,SO01330,Expired service contract,Order Management,2/1/2025,Open,High
+EX0062,SO01352,Cross-system quantity mismatch,Finance,1/24/2025,In Progress,High
+EX0063,SO01359,Billing account problem,Logistics,8/26/2025,Open,Medium
+EX0064,SO01363,Billing account problem,Service Operations,2/11/2025,In Progress,High
+EX0065,SO01405,Expired service contract,Logistics,10/1/2025,In Progress,High
+EX0066,SO01421,Expired service contract,Finance,11/27/2025,Resolved,Low
+EX0067,SO01440,Billing account problem,Logistics,12/10/2025,Open,Medium
+EX0068,SO01454,Incorrect pricing,Service Operations,10/4/2025,Resolved,Medium
+EX0069,SO01491,Service entitlement issue,Logistics,10/28/2025,In Progress,High
+EX0070,SO01545,Expired service contract,Finance,5/18/2025,In Progress,Medium
+EX0071,SO01557,Billing account problem,Order Management,1/28/2025,In Progress,Medium
+EX0072,SO01572,Billing account problem,Order Management,10/17/2025,Open,Medium
+EX0073,SO01624,Billing account problem,Logistics,3/9/2025,Open,High
+EX0074,SO01647,Expired service contract,Finance,12/18/2025,In Progress,Medium
+EX0075,SO01651,Cross-system quantity mismatch,Logistics,7/17/2025,Open,Medium
+EX0076,SO01793,Incorrect pricing,Order Management,6/23/2025,Open,Low
+EX0077,SO01799,Service entitlement issue,Order Management,2/19/2025,Open,Low
+EX0078,SO01816,Service entitlement issue,Logistics,12/7/2025,Resolved,Low
+EX0079,SO01820,Cross-system quantity mismatch,Finance,10/31/2025,Open,High
+EX0080,SO01828,Cross-system quantity mismatch,Order Management,9/3/2025,In Progress,High
+EX0081,SO01896,Billing account problem,Order Management,12/26/2025,Open,Low
+EX0082,SO01913,Cross-system quantity mismatch,Order Management,12/22/2025,Resolved,Medium
+EX0083,SO01918,Billing account problem,Logistics,8/10/2025,In Progress,Medium
+EX0084,SO01927,Cross-system quantity mismatch,Logistics,1/19/2025,Resolved,Low
+EX0085,SO01968,Service entitlement issue,Service Operations,7/2/2025,Resolved,Medium
+EX0086,SO01990,Expired service contract,Logistics,3/1/2025,In Progress,Low
+EX0087,SO02005,Incorrect pricing,Finance,6/12/2025,Resolved,Medium
+EX0088,SO02027,Cross-system quantity mismatch,Logistics,11/16/2025,In Progress,Low
+EX0089,SO02031,Incorrect pricing,Logistics,11/20/2025,In Progress,Medium
+EX0090,SO02033,Billing account problem,Order Management,10/3/2025,In Progress,Low
+EX0091,SO02049,Expired service contract,Order Management,7/11/2025,Resolved,Low
+EX0092,SO02070,Incorrect pricing,Service Operations,11/5/2025,Resolved,High
+EX0093,SO02122,Cross-system quantity mismatch,Order Management,8/15/2025,Open,Low
+EX0094,SO02154,Billing account problem,Logistics,4/18/2025,Resolved,Medium
+EX0095,SO02183,Expired service contract,Service Operations,3/1/2025,Resolved,Medium
+EX0096,SO02250,Warehouse routing issue,Service Operations,9/22/2025,Resolved,High
+EX0097,SO02251,Expired service contract,Logistics,3/11/2025,Open,High
+EX0098,SO02272,Expired service contract,Finance,1/8/2025,Resolved,Medium
+EX0099,SO02313,Cross-system quantity mismatch,Finance,4/1/2025,Resolved,High
+EX0100,SO02376,Expired service contract,Service Operations,4/22/2025,Open,High
+EX0101,SO02463,Expired service contract,Order Management,3/1/2025,Open,High
+EX0102,SO02474,Billing account problem,Logistics,4/17/2025,In Progress,Medium
+EX0103,SO02481,Incorrect pricing,Service Operations,11/21/2025,In Progress,Low
+EX0104,SO02500,Incorrect pricing,Finance,7/7/2025,Open,High
+EX0105,SO02501,Expired service contract,Service Operations,5/5/2025,In Progress,High
+EX0106,SO02510,Billing account problem,Service Operations,10/2/2025,In Progress,High
+EX0107,SO02540,Cross-system quantity mismatch,Order Management,9/23/2025,Open,High
+EX0108,SO02638,Incorrect pricing,Service Operations,7/5/2025,In Progress,Low
+EX0109,SO02654,Incorrect pricing,Logistics,9/7/2025,Open,Low
+EX0110,SO02668,Warehouse routing issue,Order Management,10/1/2025,Open,Low
+EX0111,SO02736,Incorrect pricing,Logistics,1/26/2025,Resolved,Medium
+EX0112,SO02757,Expired service contract,Service Operations,11/25/2025,In Progress,High
+EX0113,SO02763,Service entitlement issue,Order Management,12/9/2025,Open,Medium
+EX0114,SO02782,Incorrect pricing,Service Operations,6/16/2025,Resolved,High
+EX0115,SO02798,Billing account problem,Service Operations,9/17/2025,Open,Low
+EX0116,SO02829,Billing account problem,Logistics,6/20/2025,Resolved,Medium
+EX0117,SO02839,Service entitlement issue,Logistics,6/12/2025,In Progress,High
+EX0118,SO02843,Warehouse routing issue,Logistics,11/2/2025,In Progress,Medium
+EX0119,SO02886,Cross-system quantity mismatch,Order Management,11/20/2025,Resolved,High
+EX0120,SO02907,Service entitlement issue,Order Management,1/11/2025,Open,High
+EX0121,SO02950,Billing account problem,Order Management,9/29/2025,Resolved,High

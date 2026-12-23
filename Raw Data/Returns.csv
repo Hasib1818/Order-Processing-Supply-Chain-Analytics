@@ -1,0 +1,204 @@
+ReturnID,OrderID,ProductID,ReturnDate,ReturnReason,ReturnStatus
+RET0001,SO00068,P007,10/20/2025,Incorrect item,Received
+RET0002,SO00072,P011,4/6/2025,Technical issue,Received
+RET0003,SO00073,P009,3/8/2025,Customer no longer requires,Requested
+RET0004,SO00103,P003,1/4/2026,Incorrect item,Authorized
+RET0005,SO00106,P010,12/27/2025,Customer no longer requires,Received
+RET0006,SO00118,P010,4/4/2025,Customer no longer requires,Closed
+RET0007,SO00173,P011,11/6/2025,Damaged in transit,Requested
+RET0008,SO00177,P007,4/10/2025,Incorrect item,Closed
+RET0009,SO00199,P003,3/7/2025,Customer no longer requires,Received
+RET0010,SO00208,P001,11/5/2025,Damaged in transit,Closed
+RET0011,SO00212,P005,7/24/2025,Customer no longer requires,Authorized
+RET0012,SO00245,P011,2/2/2026,Damaged in transit,Closed
+RET0013,SO00246,P010,8/23/2025,Customer no longer requires,Authorized
+RET0014,SO00260,P005,9/1/2025,Technical issue,Received
+RET0015,SO00299,P007,3/31/2025,Damaged in transit,Received
+RET0016,SO00313,P002,7/13/2025,Customer no longer requires,Closed
+RET0017,SO00328,P007,2/13/2025,Technical issue,Requested
+RET0018,SO00351,P003,8/12/2025,Incorrect item,Requested
+RET0019,SO00384,P009,12/19/2025,Technical issue,Requested
+RET0020,SO00411,P012,10/24/2025,Incorrect item,Received
+RET0021,SO00418,P004,7/3/2025,Damaged in transit,Requested
+RET0022,SO00432,P001,11/10/2025,Technical issue,Authorized
+RET0023,SO00433,P003,3/20/2025,Incorrect item,Closed
+RET0024,SO00482,P001,10/3/2025,Damaged in transit,Received
+RET0025,SO00495,P005,10/4/2025,Incorrect item,Requested
+RET0026,SO00497,P006,4/20/2025,Customer no longer requires,Closed
+RET0027,SO00515,P011,12/25/2025,Technical issue,Requested
+RET0028,SO00518,P012,4/28/2025,Incorrect item,Requested
+RET0029,SO00524,P009,4/17/2025,Damaged in transit,Authorized
+RET0030,SO00527,P001,12/1/2025,Incorrect item,Received
+RET0031,SO00534,P005,11/15/2025,Technical issue,Received
+RET0032,SO00540,P001,1/14/2026,Damaged in transit,Received
+RET0033,SO00542,P011,6/29/2025,Technical issue,Received
+RET0034,SO00543,P004,2/28/2025,Damaged in transit,Requested
+RET0035,SO00558,P009,7/16/2025,Incorrect item,Requested
+RET0036,SO00561,P002,6/23/2025,Customer no longer requires,Authorized
+RET0037,SO00594,P001,7/14/2025,Incorrect item,Authorized
+RET0038,SO00605,P010,2/18/2025,Technical issue,Closed
+RET0039,SO00612,P010,1/18/2026,Damaged in transit,Authorized
+RET0040,SO00615,P007,9/27/2025,Damaged in transit,Closed
+RET0041,SO00620,P010,4/30/2025,Damaged in transit,Closed
+RET0042,SO00627,P010,4/3/2025,Incorrect item,Received
+RET0043,SO00651,P007,8/5/2025,Customer no longer requires,Requested
+RET0044,SO00664,P007,6/7/2025,Damaged in transit,Authorized
+RET0045,SO00667,P008,7/3/2025,Technical issue,Requested
+RET0046,SO00674,P001,5/9/2025,Damaged in transit,Authorized
+RET0047,SO00679,P011,6/3/2025,Incorrect item,Authorized
+RET0048,SO00695,P011,3/6/2025,Technical issue,Requested
+RET0049,SO00734,P001,7/21/2025,Damaged in transit,Authorized
+RET0050,SO00746,P008,3/19/2025,Customer no longer requires,Received
+RET0051,SO00763,P002,10/1/2025,Customer no longer requires,Closed
+RET0052,SO00769,P006,7/10/2025,Technical issue,Authorized
+RET0053,SO00788,P010,1/30/2026,Damaged in transit,Authorized
+RET0054,SO00803,P010,2/6/2025,Technical issue,Authorized
+RET0055,SO00809,P001,2/26/2025,Customer no longer requires,Requested
+RET0056,SO00825,P011,4/27/2025,Technical issue,Closed
+RET0057,SO00829,P012,6/6/2025,Technical issue,Received
+RET0058,SO00835,P003,3/30/2025,Damaged in transit,Closed
+RET0059,SO00851,P007,9/11/2025,Incorrect item,Closed
+RET0060,SO00858,P002,6/24/2025,Damaged in transit,Closed
+RET0061,SO00864,P010,12/24/2025,Damaged in transit,Closed
+RET0062,SO00915,P007,12/18/2025,Damaged in transit,Requested
+RET0063,SO00918,P010,3/24/2025,Incorrect item,Authorized
+RET0064,SO00920,P012,6/23/2025,Customer no longer requires,Authorized
+RET0065,SO00927,P007,3/22/2025,Damaged in transit,Requested
+RET0066,SO00949,P007,7/26/2025,Incorrect item,Requested
+RET0067,SO00957,P002,3/22/2025,Customer no longer requires,Received
+RET0068,SO00977,P006,3/27/2025,Technical issue,Received
+RET0069,SO00980,P006,2/11/2025,Incorrect item,Received
+RET0070,SO00988,P003,12/22/2025,Technical issue,Requested
+RET0071,SO01023,P012,8/4/2025,Customer no longer requires,Authorized
+RET0072,SO01024,P010,11/28/2025,Damaged in transit,Received
+RET0073,SO01029,P003,1/31/2026,Damaged in transit,Received
+RET0074,SO01036,P010,1/30/2026,Customer no longer requires,Closed
+RET0075,SO01049,P010,2/24/2026,Customer no longer requires,Authorized
+RET0076,SO01076,P005,1/18/2026,Technical issue,Closed
+RET0077,SO01114,P002,3/10/2025,Technical issue,Closed
+RET0078,SO01129,P004,12/22/2025,Customer no longer requires,Requested
+RET0079,SO01130,P001,12/22/2025,Technical issue,Received
+RET0080,SO01137,P012,6/2/2025,Damaged in transit,Requested
+RET0081,SO01162,P005,1/27/2026,Technical issue,Authorized
+RET0082,SO01182,P005,11/13/2025,Technical issue,Received
+RET0083,SO01189,P005,1/25/2026,Damaged in transit,Received
+RET0084,SO01195,P005,6/17/2025,Incorrect item,Requested
+RET0085,SO01221,P003,8/30/2025,Incorrect item,Authorized
+RET0086,SO01243,P008,10/6/2025,Technical issue,Closed
+RET0087,SO01287,P009,12/25/2025,Technical issue,Authorized
+RET0088,SO01305,P002,9/29/2025,Incorrect item,Authorized
+RET0089,SO01314,P011,12/24/2025,Damaged in transit,Requested
+RET0090,SO01328,P010,5/22/2025,Technical issue,Requested
+RET0091,SO01334,P004,2/10/2026,Damaged in transit,Closed
+RET0092,SO01344,P002,11/10/2025,Technical issue,Closed
+RET0093,SO01368,P009,9/14/2025,Customer no longer requires,Requested
+RET0094,SO01394,P001,11/13/2025,Damaged in transit,Authorized
+RET0095,SO01422,P001,1/29/2025,Damaged in transit,Requested
+RET0096,SO01452,P005,8/4/2025,Incorrect item,Requested
+RET0097,SO01457,P011,3/29/2025,Damaged in transit,Requested
+RET0098,SO01465,P001,1/27/2025,Damaged in transit,Closed
+RET0099,SO01482,P007,1/23/2026,Incorrect item,Authorized
+RET0100,SO01489,P001,2/9/2025,Technical issue,Authorized
+RET0101,SO01529,P006,5/21/2025,Damaged in transit,Received
+RET0102,SO01539,P001,3/29/2025,Incorrect item,Requested
+RET0103,SO01564,P005,7/17/2025,Technical issue,Closed
+RET0104,SO01571,P002,6/4/2025,Incorrect item,Received
+RET0105,SO01596,P005,10/11/2025,Technical issue,Authorized
+RET0106,SO01614,P001,7/16/2025,Technical issue,Closed
+RET0107,SO01617,P010,5/29/2025,Incorrect item,Authorized
+RET0108,SO01623,P011,12/23/2025,Damaged in transit,Authorized
+RET0109,SO01640,P002,9/30/2025,Incorrect item,Requested
+RET0110,SO01670,P001,11/21/2025,Incorrect item,Requested
+RET0111,SO01671,P006,11/8/2025,Incorrect item,Authorized
+RET0112,SO01684,P002,11/10/2025,Customer no longer requires,Requested
+RET0113,SO01700,P003,8/18/2025,Damaged in transit,Received
+RET0114,SO01722,P006,5/24/2025,Incorrect item,Authorized
+RET0115,SO01726,P003,5/26/2025,Customer no longer requires,Requested
+RET0116,SO01757,P004,4/15/2025,Damaged in transit,Received
+RET0117,SO01765,P008,12/12/2025,Incorrect item,Requested
+RET0118,SO01770,P006,5/14/2025,Technical issue,Authorized
+RET0119,SO01783,P005,9/2/2025,Technical issue,Received
+RET0120,SO01790,P003,3/1/2025,Incorrect item,Closed
+RET0121,SO01799,P005,3/30/2025,Incorrect item,Received
+RET0122,SO01809,P004,6/13/2025,Incorrect item,Requested
+RET0123,SO01811,P003,7/2/2025,Damaged in transit,Closed
+RET0124,SO01818,P010,3/2/2025,Incorrect item,Authorized
+RET0125,SO01845,P002,10/30/2025,Technical issue,Closed
+RET0126,SO01852,P008,4/13/2025,Incorrect item,Closed
+RET0127,SO01889,P007,2/2/2025,Customer no longer requires,Received
+RET0128,SO01941,P004,2/7/2025,Technical issue,Closed
+RET0129,SO01943,P001,4/25/2025,Customer no longer requires,Requested
+RET0130,SO01954,P008,3/18/2025,Damaged in transit,Requested
+RET0131,SO01955,P005,11/14/2025,Customer no longer requires,Requested
+RET0132,SO01982,P011,3/7/2025,Incorrect item,Requested
+RET0133,SO01987,P012,2/13/2026,Damaged in transit,Received
+RET0134,SO01993,P001,10/10/2025,Damaged in transit,Received
+RET0135,SO02002,P001,9/15/2025,Damaged in transit,Closed
+RET0136,SO02019,P007,1/1/2026,Incorrect item,Closed
+RET0137,SO02036,P007,8/16/2025,Technical issue,Authorized
+RET0138,SO02039,P005,3/17/2025,Customer no longer requires,Closed
+RET0139,SO02046,P004,3/19/2025,Damaged in transit,Closed
+RET0140,SO02056,P011,8/4/2025,Damaged in transit,Authorized
+RET0141,SO02066,P005,11/14/2025,Incorrect item,Authorized
+RET0142,SO02091,P002,10/24/2025,Incorrect item,Authorized
+RET0143,SO02095,P008,7/23/2025,Incorrect item,Requested
+RET0144,SO02124,P006,3/30/2025,Customer no longer requires,Received
+RET0145,SO02156,P004,5/25/2025,Incorrect item,Authorized
+RET0146,SO02177,P009,7/5/2025,Incorrect item,Received
+RET0147,SO02212,P004,7/15/2025,Customer no longer requires,Received
+RET0148,SO02218,P004,7/16/2025,Customer no longer requires,Authorized
+RET0149,SO02219,P012,6/23/2025,Damaged in transit,Received
+RET0150,SO02233,P008,2/22/2025,Damaged in transit,Received
+RET0151,SO02246,P008,10/18/2025,Customer no longer requires,Requested
+RET0152,SO02249,P012,6/14/2025,Technical issue,Received
+RET0153,SO02286,P001,7/22/2025,Incorrect item,Closed
+RET0154,SO02294,P007,7/2/2025,Damaged in transit,Authorized
+RET0155,SO02303,P003,4/20/2025,Damaged in transit,Authorized
+RET0156,SO02331,P007,11/2/2025,Technical issue,Requested
+RET0157,SO02341,P012,10/21/2025,Damaged in transit,Received
+RET0158,SO02344,P002,5/29/2025,Customer no longer requires,Authorized
+RET0159,SO02376,P007,5/28/2025,Customer no longer requires,Requested
+RET0160,SO02388,P001,6/14/2025,Damaged in transit,Received
+RET0161,SO02392,P012,4/8/2025,Technical issue,Closed
+RET0162,SO02410,P007,3/22/2025,Incorrect item,Authorized
+RET0163,SO02420,P008,9/16/2025,Damaged in transit,Received
+RET0164,SO02427,P007,7/2/2025,Customer no longer requires,Requested
+RET0165,SO02479,P011,2/14/2026,Technical issue,Received
+RET0166,SO02480,P001,12/27/2025,Technical issue,Authorized
+RET0167,SO02489,P009,1/21/2026,Incorrect item,Received
+RET0168,SO02501,P002,5/31/2025,Customer no longer requires,Requested
+RET0169,SO02505,P010,3/1/2025,Damaged in transit,Authorized
+RET0170,SO02521,P003,3/18/2025,Incorrect item,Requested
+RET0171,SO02538,P007,9/6/2025,Technical issue,Requested
+RET0172,SO02555,P001,12/4/2025,Customer no longer requires,Requested
+RET0173,SO02564,P005,9/16/2025,Damaged in transit,Received
+RET0174,SO02572,P005,7/9/2025,Customer no longer requires,Authorized
+RET0175,SO02600,P012,5/29/2025,Damaged in transit,Received
+RET0176,SO02613,P005,12/18/2025,Customer no longer requires,Requested
+RET0177,SO02619,P003,9/13/2025,Technical issue,Received
+RET0178,SO02660,P002,9/14/2025,Damaged in transit,Authorized
+RET0179,SO02677,P004,3/12/2025,Damaged in transit,Closed
+RET0180,SO02682,P005,1/24/2025,Incorrect item,Requested
+RET0181,SO02701,P001,3/1/2025,Damaged in transit,Requested
+RET0182,SO02722,P007,5/22/2025,Incorrect item,Authorized
+RET0183,SO02751,P009,1/1/2026,Damaged in transit,Requested
+RET0184,SO02782,P001,7/10/2025,Customer no longer requires,Requested
+RET0185,SO02801,P011,9/15/2025,Customer no longer requires,Authorized
+RET0186,SO02803,P011,9/8/2025,Incorrect item,Closed
+RET0187,SO02818,P001,4/8/2025,Incorrect item,Received
+RET0188,SO02821,P011,7/22/2025,Incorrect item,Received
+RET0189,SO02825,P007,8/5/2025,Incorrect item,Closed
+RET0190,SO02845,P008,10/20/2025,Damaged in transit,Closed
+RET0191,SO02871,P008,4/8/2025,Damaged in transit,Closed
+RET0192,SO02903,P008,1/1/2026,Technical issue,Requested
+RET0193,SO02908,P012,10/12/2025,Customer no longer requires,Requested
+RET0194,SO02912,P012,5/31/2025,Technical issue,Closed
+RET0195,SO02919,P002,3/9/2025,Damaged in transit,Received
+RET0196,SO02923,P002,1/31/2025,Technical issue,Received
+RET0197,SO02927,P005,10/6/2025,Incorrect item,Received
+RET0198,SO02929,P002,11/13/2025,Technical issue,Received
+RET0199,SO02931,P002,7/2/2025,Technical issue,Closed
+RET0200,SO02967,P011,11/29/2025,Customer no longer requires,Requested
+RET0201,SO02980,P002,8/5/2025,Technical issue,Closed
+RET0202,SO02983,P006,12/8/2025,Damaged in transit,Authorized
+RET0203,SO02996,P011,7/26/2025,Incorrect item,Closed

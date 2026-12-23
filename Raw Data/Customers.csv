@@ -1,0 +1,201 @@
+CustomerID,CustomerName,Country,City,BillingAccountID,PaymentTermsDays,CustomerSegment
+C0001,Industrial Customer 001,Belgium,Brussels,BA0001,60,Distributor
+C0002,Industrial Customer 002,France,Lyon,BA0002,30,Industrial End User
+C0003,Industrial Customer 003,Belgium,Ghent,BA0003,60,Industrial End User
+C0004,Industrial Customer 004,Belgium,Ghent,BA0004,45,OEM
+C0005,Industrial Customer 005,Hungary,Budapest,BA0005,30,OEM
+C0006,Industrial Customer 006,Czechia,Ostrava,BA0006,30,Industrial End User
+C0007,Industrial Customer 007,France,Lille,BA0007,60,Industrial End User
+C0008,Industrial Customer 008,Czechia,Brno,BA0008,30,Distributor
+C0009,Industrial Customer 009,Spain,Barcelona,BA0009,30,OEM
+C0010,Industrial Customer 010,Poland,Kraków,BA0010,45,OEM
+C0011,Industrial Customer 011,France,Paris,BA0011,30,OEM
+C0012,Industrial Customer 012,Poland,Warsaw,BA0012,45,Distributor
+C0013,Industrial Customer 013,Spain,Barcelona,BA0013,30,Industrial End User
+C0014,Industrial Customer 014,Austria,Linz,BA0014,30,Distributor
+C0015,Industrial Customer 015,Belgium,Ghent,BA0015,45,Industrial End User
+C0016,Industrial Customer 016,Spain,Barcelona,BA0016,60,OEM
+C0017,Industrial Customer 017,Belgium,Brussels,BA0017,60,OEM
+C0018,Industrial Customer 018,Netherlands,Rotterdam,BA0018,30,OEM
+C0019,Industrial Customer 019,Poland,Kraków,BA0019,45,Industrial End User
+C0020,Industrial Customer 020,Italy,Milan,BA0020,45,Distributor
+C0021,Industrial Customer 021,France,Lille,BA0021,45,Industrial End User
+C0022,Industrial Customer 022,Belgium,Ghent,BA0022,60,OEM
+C0023,Industrial Customer 023,Czechia,Ostrava,BA0023,30,OEM
+C0024,Industrial Customer 024,Austria,Graz,BA0024,45,Industrial End User
+C0025,Industrial Customer 025,Czechia,Prague,BA0025,60,Distributor
+C0026,Industrial Customer 026,Hungary,Budapest,BA0026,30,Distributor
+C0027,Industrial Customer 027,Poland,Kraków,BA0027,30,OEM
+C0028,Industrial Customer 028,Spain,Valencia,BA0028,45,OEM
+C0029,Industrial Customer 029,Austria,Graz,BA0029,60,Distributor
+C0030,Industrial Customer 030,Germany,Berlin,BA0030,30,OEM
+C0031,Industrial Customer 031,Czechia,Ostrava,BA0031,45,Industrial End User
+C0032,Industrial Customer 032,Spain,Barcelona,BA0032,60,Distributor
+C0033,Industrial Customer 033,Italy,Milan,BA0033,30,Industrial End User
+C0034,Industrial Customer 034,Austria,Vienna,BA0034,30,OEM
+C0035,Industrial Customer 035,Germany,Hamburg,BA0035,30,Industrial End User
+C0036,Industrial Customer 036,Poland,Wrocław,BA0036,30,Distributor
+C0037,Industrial Customer 037,Poland,Wrocław,BA0037,45,Industrial End User
+C0038,Industrial Customer 038,Netherlands,Eindhoven,BA0038,30,Industrial End User
+C0039,Industrial Customer 039,Belgium,Ghent,BA0039,60,Distributor
+C0040,Industrial Customer 040,Italy,Milan,BA0040,45,Distributor
+C0041,Industrial Customer 041,Germany,Berlin,BA0041,30,Industrial End User
+C0042,Industrial Customer 042,Netherlands,Eindhoven,BA0042,30,Industrial End User
+C0043,Industrial Customer 043,Belgium,Ghent,BA0043,45,Industrial End User
+C0044,Industrial Customer 044,Czechia,Ostrava,BA0044,30,OEM
+C0045,Industrial Customer 045,Italy,Milan,BA0045,60,Industrial End User
+C0046,Industrial Customer 046,Hungary,Debrecen,BA0046,45,Distributor
+C0047,Industrial Customer 047,Hungary,Budapest,BA0047,45,Distributor
+C0048,Industrial Customer 048,France,Lyon,BA0048,30,Industrial End User
+C0049,Industrial Customer 049,Belgium,Brussels,BA0049,60,Distributor
+C0050,Industrial Customer 050,Belgium,Ghent,BA0050,30,OEM
+C0051,Industrial Customer 051,Austria,Linz,BA0051,30,Distributor
+C0052,Industrial Customer 052,Czechia,Ostrava,BA0052,45,OEM
+C0053,Industrial Customer 053,Czechia,Ostrava,BA0053,60,OEM
+C0054,Industrial Customer 054,Netherlands,Utrecht,BA0054,60,Industrial End User
+C0055,Industrial Customer 055,Italy,Turin,BA0055,60,Distributor
+C0056,Industrial Customer 056,Belgium,Brussels,BA0056,30,OEM
+C0057,Industrial Customer 057,Italy,Milan,BA0057,60,Industrial End User
+C0058,Industrial Customer 058,France,Lille,BA0058,30,OEM
+C0059,Industrial Customer 059,Belgium,Ghent,BA0059,60,OEM
+C0060,Industrial Customer 060,France,Lyon,BA0060,30,Distributor
+C0061,Industrial Customer 061,Belgium,Ghent,BA0061,30,Distributor
+C0062,Industrial Customer 062,Austria,Vienna,BA0062,60,OEM
+C0063,Industrial Customer 063,Spain,Valencia,BA0063,45,OEM
+C0064,Industrial Customer 064,Austria,Graz,BA0064,30,OEM
+C0065,Industrial Customer 065,Belgium,Ghent,BA0065,45,Distributor
+C0066,Industrial Customer 066,Poland,Kraków,BA0066,45,Industrial End User
+C0067,Industrial Customer 067,Hungary,Debrecen,BA0067,60,Industrial End User
+C0068,Industrial Customer 068,Belgium,Brussels,BA0068,45,Industrial End User
+C0069,Industrial Customer 069,Italy,Milan,BA0069,30,OEM
+C0070,Industrial Customer 070,France,Lille,BA0070,45,OEM
+C0071,Industrial Customer 071,Poland,Warsaw,BA0071,45,Distributor
+C0072,Industrial Customer 072,France,Lyon,BA0072,45,Industrial End User
+C0073,Industrial Customer 073,Belgium,Brussels,BA0073,60,Industrial End User
+C0074,Industrial Customer 074,Hungary,Budapest,BA0074,30,OEM
+C0075,Industrial Customer 075,Poland,Kraków,BA0075,45,OEM
+C0076,Industrial Customer 076,Poland,Warsaw,BA0076,30,Distributor
+C0077,Industrial Customer 077,Hungary,Győr,BA0077,45,Distributor
+C0078,Industrial Customer 078,Netherlands,Utrecht,BA0078,60,Industrial End User
+C0079,Industrial Customer 079,Czechia,Ostrava,BA0079,60,Distributor
+C0080,Industrial Customer 080,Germany,Munich,BA0080,45,OEM
+C0081,Industrial Customer 081,Hungary,Debrecen,BA0081,60,Industrial End User
+C0082,Industrial Customer 082,Hungary,Debrecen,BA0082,45,OEM
+C0083,Industrial Customer 083,Hungary,Debrecen,BA0083,45,Industrial End User
+C0084,Industrial Customer 084,Czechia,Prague,BA0084,30,Industrial End User
+C0085,Industrial Customer 085,Belgium,Brussels,BA0085,30,Industrial End User
+C0086,Industrial Customer 086,Belgium,Ghent,BA0086,30,Distributor
+C0087,Industrial Customer 087,Belgium,Ghent,BA0087,30,Industrial End User
+C0088,Industrial Customer 088,Spain,Madrid,BA0088,60,OEM
+C0089,Industrial Customer 089,Poland,Wrocław,BA0089,60,Industrial End User
+C0090,Industrial Customer 090,Czechia,Brno,BA0090,45,OEM
+C0091,Industrial Customer 091,Italy,Milan,BA0091,45,Distributor
+C0092,Industrial Customer 092,Germany,Hamburg,BA0092,60,Distributor
+C0093,Industrial Customer 093,Austria,Graz,BA0093,30,OEM
+C0094,Industrial Customer 094,Austria,Linz,BA0094,60,OEM
+C0095,Industrial Customer 095,Belgium,Ghent,BA0095,30,Industrial End User
+C0096,Industrial Customer 096,Netherlands,Rotterdam,BA0096,45,OEM
+C0097,Industrial Customer 097,France,Paris,BA0097,45,OEM
+C0098,Industrial Customer 098,Austria,Linz,BA0098,60,Distributor
+C0099,Industrial Customer 099,Spain,Valencia,BA0099,60,OEM
+C0100,Industrial Customer 100,Czechia,Brno,BA0100,60,OEM
+C0101,Industrial Customer 101,Germany,Berlin,BA0101,30,OEM
+C0102,Industrial Customer 102,Czechia,Prague,BA0102,45,Distributor
+C0103,Industrial Customer 103,Spain,Madrid,BA0103,60,Distributor
+C0104,Industrial Customer 104,France,Lille,BA0104,60,Distributor
+C0105,Industrial Customer 105,Czechia,Brno,BA0105,45,OEM
+C0106,Industrial Customer 106,Belgium,Ghent,BA0106,45,Distributor
+C0107,Industrial Customer 107,Hungary,Budapest,BA0107,45,OEM
+C0108,Industrial Customer 108,Netherlands,Rotterdam,BA0108,60,Distributor
+C0109,Industrial Customer 109,Czechia,Ostrava,BA0109,45,Industrial End User
+C0110,Industrial Customer 110,Hungary,Budapest,BA0110,30,Industrial End User
+C0111,Industrial Customer 111,Germany,Hamburg,BA0111,30,Distributor
+C0112,Industrial Customer 112,Spain,Valencia,BA0112,30,Distributor
+C0113,Industrial Customer 113,Germany,Munich,BA0113,45,Distributor
+C0114,Industrial Customer 114,Hungary,Győr,BA0114,30,Industrial End User
+C0115,Industrial Customer 115,France,Lille,BA0115,30,Distributor
+C0116,Industrial Customer 116,Czechia,Brno,BA0116,60,Industrial End User
+C0117,Industrial Customer 117,Germany,Munich,BA0117,30,OEM
+C0118,Industrial Customer 118,Poland,Warsaw,BA0118,30,Industrial End User
+C0119,Industrial Customer 119,Italy,Turin,BA0119,60,Industrial End User
+C0120,Industrial Customer 120,France,Paris,BA0120,30,Industrial End User
+C0121,Industrial Customer 121,Belgium,Antwerp,BA0121,30,Distributor
+C0122,Industrial Customer 122,France,Lyon,BA0122,45,Distributor
+C0123,Industrial Customer 123,Netherlands,Rotterdam,BA0123,30,OEM
+C0124,Industrial Customer 124,France,Paris,BA0124,45,Distributor
+C0125,Industrial Customer 125,Belgium,Antwerp,BA0125,45,Industrial End User
+C0126,Industrial Customer 126,Czechia,Brno,BA0126,60,Industrial End User
+C0127,Industrial Customer 127,Italy,Milan,BA0127,30,Distributor
+C0128,Industrial Customer 128,Germany,Hamburg,BA0128,45,OEM
+C0129,Industrial Customer 129,Belgium,Ghent,BA0129,45,Distributor
+C0130,Industrial Customer 130,Italy,Turin,BA0130,60,Industrial End User
+C0131,Industrial Customer 131,Belgium,Antwerp,BA0131,60,OEM
+C0132,Industrial Customer 132,Netherlands,Rotterdam,BA0132,60,Distributor
+C0133,Industrial Customer 133,Hungary,Debrecen,BA0133,60,Industrial End User
+C0134,Industrial Customer 134,France,Paris,BA0134,45,OEM
+C0135,Industrial Customer 135,Italy,Bologna,BA0135,45,Industrial End User
+C0136,Industrial Customer 136,Belgium,Ghent,BA0136,45,Industrial End User
+C0137,Industrial Customer 137,Netherlands,Eindhoven,BA0137,45,Distributor
+C0138,Industrial Customer 138,Poland,Wrocław,BA0138,45,Industrial End User
+C0139,Industrial Customer 139,Germany,Munich,BA0139,45,Industrial End User
+C0140,Industrial Customer 140,Poland,Wrocław,BA0140,60,OEM
+C0141,Industrial Customer 141,Spain,Valencia,BA0141,45,Distributor
+C0142,Industrial Customer 142,Czechia,Prague,BA0142,45,Distributor
+C0143,Industrial Customer 143,France,Paris,BA0143,60,Industrial End User
+C0144,Industrial Customer 144,Italy,Turin,BA0144,45,Distributor
+C0145,Industrial Customer 145,France,Lille,BA0145,45,Industrial End User
+C0146,Industrial Customer 146,Germany,Hamburg,BA0146,30,Distributor
+C0147,Industrial Customer 147,Czechia,Ostrava,BA0147,60,Industrial End User
+C0148,Industrial Customer 148,Italy,Milan,BA0148,30,Industrial End User
+C0149,Industrial Customer 149,Netherlands,Rotterdam,BA0149,30,OEM
+C0150,Industrial Customer 150,Hungary,Budapest,BA0150,30,Distributor
+C0151,Industrial Customer 151,Spain,Madrid,BA0151,45,Distributor
+C0152,Industrial Customer 152,Spain,Madrid,BA0152,60,Industrial End User
+C0153,Industrial Customer 153,Poland,Kraków,BA0153,45,OEM
+C0154,Industrial Customer 154,Germany,Hamburg,BA0154,60,OEM
+C0155,Industrial Customer 155,Belgium,Antwerp,BA0155,30,OEM
+C0156,Industrial Customer 156,Czechia,Brno,BA0156,30,Industrial End User
+C0157,Industrial Customer 157,France,Lyon,BA0157,45,OEM
+C0158,Industrial Customer 158,Austria,Linz,BA0158,60,Industrial End User
+C0159,Industrial Customer 159,Spain,Barcelona,BA0159,45,Industrial End User
+C0160,Industrial Customer 160,Czechia,Brno,BA0160,60,Distributor
+C0161,Industrial Customer 161,Germany,Hamburg,BA0161,45,Distributor
+C0162,Industrial Customer 162,Netherlands,Rotterdam,BA0162,60,Distributor
+C0163,Industrial Customer 163,Czechia,Brno,BA0163,60,OEM
+C0164,Industrial Customer 164,Netherlands,Utrecht,BA0164,30,Industrial End User
+C0165,Industrial Customer 165,Netherlands,Rotterdam,BA0165,45,Distributor
+C0166,Industrial Customer 166,Italy,Bologna,BA0166,30,OEM
+C0167,Industrial Customer 167,Germany,Munich,BA0167,45,Industrial End User
+C0168,Industrial Customer 168,Germany,Hamburg,BA0168,30,OEM
+C0169,Industrial Customer 169,Poland,Kraków,BA0169,45,Industrial End User
+C0170,Industrial Customer 170,Austria,Graz,BA0170,30,OEM
+C0171,Industrial Customer 171,Poland,Kraków,BA0171,60,Industrial End User
+C0172,Industrial Customer 172,Hungary,Debrecen,BA0172,45,Distributor
+C0173,Industrial Customer 173,Hungary,Győr,BA0173,45,Distributor
+C0174,Industrial Customer 174,Poland,Wrocław,BA0174,60,Industrial End User
+C0175,Industrial Customer 175,Czechia,Ostrava,BA0175,30,Distributor
+C0176,Industrial Customer 176,France,Paris,BA0176,45,Distributor
+C0177,Industrial Customer 177,Hungary,Győr,BA0177,45,Industrial End User
+C0178,Industrial Customer 178,Poland,Wrocław,BA0178,30,Distributor
+C0179,Industrial Customer 179,Germany,Hamburg,BA0179,60,OEM
+C0180,Industrial Customer 180,Poland,Wrocław,BA0180,60,Industrial End User
+C0181,Industrial Customer 181,Hungary,Budapest,BA0181,60,Distributor
+C0182,Industrial Customer 182,Germany,Berlin,BA0182,30,OEM
+C0183,Industrial Customer 183,Netherlands,Utrecht,BA0183,45,OEM
+C0184,Industrial Customer 184,Austria,Graz,BA0184,45,Distributor
+C0185,Industrial Customer 185,Netherlands,Utrecht,BA0185,45,OEM
+C0186,Industrial Customer 186,Austria,Vienna,BA0186,60,Industrial End User
+C0187,Industrial Customer 187,Hungary,Győr,BA0187,30,Industrial End User
+C0188,Industrial Customer 188,Belgium,Ghent,BA0188,30,OEM
+C0189,Industrial Customer 189,France,Lyon,BA0189,30,Industrial End User
+C0190,Industrial Customer 190,Germany,Munich,BA0190,30,Distributor
+C0191,Industrial Customer 191,Belgium,Ghent,BA0191,30,Distributor
+C0192,Industrial Customer 192,Netherlands,Utrecht,BA0192,30,Industrial End User
+C0193,Industrial Customer 193,Spain,Valencia,BA0193,60,OEM
+C0194,Industrial Customer 194,Germany,Berlin,BA0194,30,Industrial End User
+C0195,Industrial Customer 195,Hungary,Győr,BA0195,60,Industrial End User
+C0196,Industrial Customer 196,Poland,Kraków,BA0196,60,OEM
+C0197,Industrial Customer 197,Belgium,Ghent,BA0197,60,Industrial End User
+C0198,Industrial Customer 198,France,Lyon,BA0198,60,Distributor
+C0199,Industrial Customer 199,Spain,Madrid,BA0199,60,OEM
+C0200,Industrial Customer 200,Italy,Bologna,BA0200,45,Industrial End User

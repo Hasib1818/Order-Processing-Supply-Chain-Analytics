@@ -1,0 +1,13 @@
+ProductID,SKU,Brand,Family,Category,Specification,SourceURL,DataOrigin
+P001,TM221C16R,Schneider Electric,Modicon M221,Programmable logic controller,"16 I/O, 7 relay outputs",https://www.se.com/sg/en/product/TM221C16R/,Public product reference; verify current regional listing
+P002,ATV320U15N4C,Schneider Electric,Altivar Machine,Variable speed drive,"1.5 kW, 380–500 V, three-phase",https://www.se.com/sg/en/product/ATV320U15N4C/,Public product reference; verify current regional listing
+P003,ATV320U22N4C,Schneider Electric,Altivar Machine,Variable speed drive,"2.2 kW, 380–500 V, three-phase",https://www.se.com/sg/en/product/ATV320U22N4C/,Public product reference; verify current regional listing
+P004,LC1D09BD,Schneider Electric,TeSys Deca,Contactor,"9 A, 24 V DC coil",https://www.se.com/sg/en/product/LC1D09BD/,Public product reference; verify current regional listing
+P005,LC1D12BD,Schneider Electric,TeSys Deca,Contactor,"12 A, 24 V DC coil",https://www.se.com/sg/en/product/LC1D12BD/,Public product reference; verify current regional listing
+P006,GV2ME14,Schneider Electric,TeSys Deca,Motor circuit breaker,6–10 A,https://www.se.com/sg/en/product/GV2ME14/,Public product reference; verify current regional listing
+P007,GV2ME10,Schneider Electric,TeSys GV2,Motor circuit breaker,4–6.3 A,https://www.se.com/sg/en/product/GV2ME10/,Public product reference; verify current regional listing
+P008,XB5AA31,Schneider Electric,Harmony XB5,Pushbutton,"Green, 22 mm",https://www.se.com/sg/en/product/XB5AA31/,Public product reference; verify current regional listing
+P009,RXM2AB2BD,Schneider Electric,Harmony,Plug-in relay,"12 A, 2 changeover contacts, 24 V DC",https://www.se.com/sg/en/product/RXM2AB2BD/,Public product reference; verify current regional listing
+P010,ABL8REM24030,Schneider Electric,Modicon,Power supply,"24 V DC, 3 A",https://www.se.com/sg/en/product/ABL8REM24030/,Public product reference; verify current regional listing
+P011,A9F74116,Schneider Electric,Acti9 iC60N,Miniature circuit breaker,"1 pole, 16 A, C curve",https://www.se.com/sg/en/product/A9F74116/,Public product reference; verify current regional listing
+P012,A9F74332,Schneider Electric,Acti9 iC60N,Miniature circuit breaker,"3 pole, 32 A, C curve",https://www.se.com/sg/en/product/A9F74332/,Public product reference; verify current regional listing

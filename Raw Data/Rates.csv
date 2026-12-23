@@ -1,0 +1,13 @@
+ProductID,Currency,SimulatedUnitPriceEUR,SimulatedUnitCostEUR,EffectiveFrom,DataOrigin
+P001,EUR,1401.03,935.57,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P002,EUR,1550.43,1115.49,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P003,EUR,201.22,155.97,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P004,EUR,1378.41,1016.18,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P005,EUR,261.12,174.97,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P006,EUR,689.46,527.68,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P007,EUR,1171.42,872.18,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P008,EUR,817.63,511.38,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P009,EUR,1013.84,600.97,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P010,EUR,1495.77,1056.51,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P011,EUR,1373.02,893.71,1/1/2025,Synthetic training assumption; not actual Schneider pricing
+P012,EUR,1748.28,1326.29,1/1/2025,Synthetic training assumption; not actual Schneider pricing
