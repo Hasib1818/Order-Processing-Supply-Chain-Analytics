@@ -197,7 +197,7 @@ monitoring, exception identification and interactive filtering.
 **Objective** — Monitor order processing performance, identify
 blocked orders and track operational exceptions.
 
-![Order Management Dashboard](<Dashboards/OrderManagementControlDashboard.gif>)
+![Order Management Dashboard](<../Dashboards/OrderManagementControlDashboard.gif>)
 
 **Key KPIs**
 
