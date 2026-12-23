@@ -228,7 +228,7 @@ This project demonstrates an end-to-end application of SQL and Power BI to order
 ## Project Documentation and Evidence
 
 - **Full business report:** [`Documentation/project-report.md`](Documentation/Report.md)
-- **SQL scripts:** [`SQL/`](sql/)
+- **SQL scripts:** [`SQL/`](Sql/)
 - **SQLite database:** [`Database/Operations.sqlite`](Database/Operations.sqlite)
 - **Dashboard previews:** [`Dashboards/`](Dashboards/)
 - **SQL execution evidence:** [`Results/`](Results/)
