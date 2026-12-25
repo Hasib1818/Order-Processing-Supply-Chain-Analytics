@@ -178,23 +178,47 @@ order-processing-supply-chain-analytics/
 │   ├── Installations.csv
 │   ├── Inventory.csv
 │   ├── Invoices.csv
+│   ├── OrdersLines.csv
 │   ├── Orders.csv
+│   ├── Product_Master.csv
 │   ├── Products.csv
+│   ├── Rates.csv
+│   ├── Returns.csv
 │   ├── Sites.csv
 │   └── SystemMirror.csv
 ├── SQL/
 │   ├── 01.sql
 │   ├── 02.sql
-│   ├── ...
+│   ├── 03.sql
+│   ├── 04.sql
+│   ├── 05.sql
+│   ├── 06.sql
+│   ├── 07.sql
+│   ├── 08.sql
+│   ├── 09.sql
+│   ├── 10.sql
+│   ├── 11.sql
 │   └── 12.sql
 ├── Dashboards/
 │   ├── OrderManagementControlDashboard.gif
 │   ├── SupplyChain&LogisticsDashboard.gif
 │   └── Financial&ContractPerformanceDashboard.gif
 ├── Results/
-│   └── SQL investigation screenshots
+│   └── 01 Investigation.png
+│   ├── 02 Investigation.png
+│   ├── 03 Investigation.png
+│   ├── 04 Investigation.png
+│   ├── 05 Investigation.png
+│   ├── 06 Investigation.png
+│   ├── 07 Investigation.png
+│   ├── 08 Investigation.png
+│   ├── 09Investigation.png
+│   ├── 10A Investigation.png
+│   ├── 10B Investigation.png
+│   ├── 11 Investigation.png
+│   └── 12 Investigation.png
 └── Documentation/
-    ├── report.md
+│   └── report.md
 ```
 
 ## How to Run the SQL Analyses
